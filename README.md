@@ -33,7 +33,7 @@ GOYO Studio는 실제로 운영 중인 웹 서비스 **사우나 고요**의 데
 - 데모: https://goyo-studio-demo.vercel.app/ (새로 만든 가상 데이터, 코드는 스튜디오와 같음)
 - 구조 문서: `docs/architecture.md`, `docs/data-and-ai.md`, `docs/taxonomy-structure.md`
 - 평가 방식과 공개 가능한 품질 비율: `docs/evaluation.md`
-- AI 판단을 사람이 고친 기록: `docs/delegation-log.md`
+- AI 판단을 사람이 고친 기록: `docs/위임로그/김유민.md`
 
 **RLS 대신 택한 방식(요약)**: DB의 공개 접근 권한을 모두 회수하고, 서버에서만 DB에 접근하며, 모든 데이터 기능 앞에서 로그인·운영자 여부를 확인하고, 개발·운영 DB가 섞이지 않게 환경 꼬리표로 쓰기를 막습니다.
 
@@ -180,7 +180,7 @@ flowchart TB
 - 고른 이유: 운영자가 창 하나만 보면서 여러 작업을 조율하기 위해. 포기한 것: 승인을 바로 주고받는 것(한 단계를 더 거쳐 감). 중간 전달자가 질문을 바꿀 위험도 생겼습니다(실제로 한 번 있었음 — 위임 로그 참고).
 - 프로젝트 전용 스킬·훅은 쓰지 않았습니다.
 
-AI 판단을 운영자가 고친 기록: [docs/delegation-log.md](docs/delegation-log.md)
+AI 판단을 운영자가 고친 기록: [docs/위임로그/김유민.md](docs/위임로그/김유민.md)
 
 ## 13. 문서
 
@@ -190,7 +190,7 @@ AI 판단을 운영자가 고친 기록: [docs/delegation-log.md](docs/delegatio
 | [docs/data-and-ai.md](docs/data-and-ai.md) | 데이터 출처 다루는 원칙, AI 호출 원칙과 프롬프트 설계 |
 | [docs/evaluation.md](docs/evaluation.md) | 성과 측정 방식, 정답 기준, 품질 측정 방법 |
 | [docs/taxonomy-structure.md](docs/taxonomy-structure.md) | 이벤트 사전의 필드·상태 값·이름 규칙(사전 내용은 없음) |
-| [docs/delegation-log.md](docs/delegation-log.md) | 위임 로그(공개 범위) |
+| [docs/위임로그/김유민.md](docs/위임로그/김유민.md) | 위임 로그(공개 범위) |
 | [screenshots/](screenshots/) | 데모 화면 캡처(가상 데이터) |
 
 ## 이 저장소에 없는 것
